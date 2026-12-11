@@ -2,6 +2,7 @@
  <img width="256" height="256" alt="icon" src="https://github.com/user-attachments/assets/3fad6211-ecfd-4e22-b8b9-e4bdeecf639b" />
 
 </p>
+<img width="1536" height="1454" alt="docscan_new_detail_screen" src="https://github.com/user-attachments/assets/beba8e02-91bd-496b-bc15-a5780126debf" />
 
 <h1 align="center">DocScan 文档扫描</h1>
 
